@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this governance policy in research or engineering documentation, please cite it as below."
+title: "Codex Agent Governance: A First-Principles AGENTS.md"
+type: software
+authors:
+  - name: Furinaaa-Cancan
+repository-code: "https://github.com/Furinaaa-Cancan/codex-agent-governance"
+url: "https://github.com/Furinaaa-Cancan/codex-agent-governance"
+version: 1.0.0
+date-released: 2026-08-14
+license: MIT
+keywords:
+  - coding agents
+  - agent governance
+  - AGENTS.md
+  - context engineering
+  - software engineering
+  - Codex
